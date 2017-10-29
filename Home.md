@@ -21,4 +21,5 @@ Touhou Splits is a score-tracking program for Touhou and other PC shmups! Touhou
 ## How to Use ##
 
 * [Quick Start Guide](https://bitbucket.org/MPOstermann/touhousplits/wiki/Quick%20Start%20Guide)
+* [Configuring Hotkeys](https://bitbucket.org/MPOstermann/touhousplits/wiki/Configuring%20Hotkeys)
 * [Frequently Asked Questions](https://bitbucket.org/MPOstermann/touhousplits/wiki/Frequently%20Asked%20Questions)
