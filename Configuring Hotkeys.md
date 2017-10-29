@@ -15,7 +15,6 @@ Toggles all other hotkeys on or off. This can be useful if you need to disable a
 **StartOrStopRecordingAplits (default: NumPad7)**
 
 Either starts recording splits, or stops the current recording session depending on whether recording is currently taking place.
-**
-SplitToNextSegment (default: NumPad0)**
 
+**SplitToNextSegment (default: NumPad0)**
 If splits recording is currently in progress, this hotkey will split to the next segment. If you are on the last segment, then this will end the current recording session.
