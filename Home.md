@@ -17,3 +17,5 @@ Touhou Splits is a score-tracking program for Touhou and other PC shmups! Touhou
 * Touhou 8: Imperishable Night
 
 ## How to Use ##
+
+* [Quick Start Guide](https://bitbucket.org/MPOstermann/touhousplits/wiki/Quick%20Start%20Guide)
