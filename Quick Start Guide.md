@@ -24,6 +24,10 @@ When finished, click the Save button and choose a location to save your splits f
 
 Now that your splits are save to file, you can load these splits in the future by selecting *File > Open Splits*.
 
+
+
+
+
 ## Record New Splits ##
 
 After loading a splits file, you can start the associated Touhou game and start recording your scores! Open your Touhou game, and then press the Start Recording Splits hotkey (NumPad7 by default). You'll notice that your current score appears at the bottom as well as next to the first segment.
