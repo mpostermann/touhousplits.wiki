@@ -1,8 +1,8 @@
 # Configuring Hotkeys #
 
-The first time you run TouhouSplits.exe, it will create a * TouhouSplits\Hotkeys.xml file in your %APPDATA% path (usually C:\Users\[Your user name]\Roaming). You can edit this file to configure the program hotkeys.
+The first time you run TouhouSplits.exe, it will create a **TouhouSplits\Hotkeys.xml** file in your %APPDATA% path (usually C:\Users\\[Your user name]\Roaming). You can edit this file to configure the program hotkeys.
 
-Each *Hotkey* node represents one available hotkey. Each node must have a corresponding *method* and *keys* attribute. Except for the ToggleHotkeys method, Each method can have any number of hotkeys associated with it (including 0).
+Each *Hotkey* node represents one available hotkey. Each node must have a corresponding *method* and *keys* attribute. Except for the ToggleHotkeys method, each method can have any number of hotkeys associated with it (including 0).
 
 A listing of all of the available keys values can be found here: [link](https://msdn.microsoft.com/en-us/library/system.windows.forms.keys(v=vs.110).aspx) 
 
@@ -17,4 +17,5 @@ Toggles all other hotkeys on or off. This can be useful if you need to disable a
 Either starts recording splits, or stops the current recording session depending on whether recording is currently taking place.
 
 **SplitToNextSegment (default: NumPad0)**
+
 If splits recording is currently in progress, this hotkey will split to the next segment. If you are on the last segment, then this will end the current recording session.
