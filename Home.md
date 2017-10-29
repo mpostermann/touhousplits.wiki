@@ -12,7 +12,7 @@ Touhou Splits is a score-tracking program for Touhou and other PC shmups! Touhou
 * Compare your segment scores with your personal bests
 * Configuration-based score reading - program should be future-proof to work with all future Touhou games (or any x86 PC shmup for that matter)
 
-## Supported Games ##
+## Current Supported Games ##
 
 * Touhou 6: the Embodiment of Scarlet Devil
 * Touhou 7: Perfect Cherry Blossom
