@@ -28,7 +28,11 @@ Now that your splits are save to file, you can load these splits in the future b
 
 After loading a splits file, you can start the associated Touhou game and start recording your scores! Open your Touhou game, and then press the Start Recording Splits hotkey (NumPad7 by default). You'll notice that your current score appears at the bottom as well as next to the first segment.
 
+![MainWindow-Recording0.png](https://bitbucket.org/repo/BgbqjRL/images/3509807699-MainWindow-Recording0.png)
+
 Now play the game like normal! Once you reach the end of the segment, press the Split Segment hotkey (NumPad0 by default). You'll notice that the segment for the first segment stops increasing, and now your score appears next to the second segment. Continue playing the game, pressing NumPad0 at the end of each segment until you have finished the run (or you can stop recording early by pressing NumPad7 again).
+
+![MainWindow-Recording1.png](https://bitbucket.org/repo/BgbqjRL/images/1344536243-MainWindow-Recording1.png)
 
 If your final score was less than your personal best, then your score will appear in red. If you did beat your personal best, then your score will appear in green, and your splits file will automatically be updated with your new scores!
 
