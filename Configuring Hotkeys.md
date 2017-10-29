@@ -8,14 +8,14 @@ A listing of all of the available keys values can be found here: [link](https://
 
 ## Methods ##
 
-* ToggleHotkeys (default: NumPad+)
+**ToggleHotkeys (default: NumPad+)**
 
 Toggles all other hotkeys on or off. This can be useful if you need to disable all other hotkeys temporarily (for example, to type in stream chat). Unlike other methods, the ToggleHotkeys method cannot have more than one hotkey associated with it.
 
-* StartOrStopRecordingAplits (default: NumPad7)
+**StartOrStopRecordingAplits (default: NumPad7)**
 
 Either starts recording splits, or stops the current recording session depending on whether recording is currently taking place.
-
-* SplitToNextSegment (default: NumPad0)
+**
+SplitToNextSegment (default: NumPad0)**
 
 If splits recording is currently in progress, this hotkey will split to the next segment. If you are on the last segment, then this will end the current recording session.
