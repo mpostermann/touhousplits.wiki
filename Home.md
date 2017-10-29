@@ -3,3 +3,17 @@
 # Welcome!
 
 Touhou Splits is a score-tracking program for Touhou and other PC shmups! Touhou Splits makes it easy to track your scores for individual stages or segments while playing a run.
+
+## Features ##
+
+* Reads your score while you are running a game
+* Compare your segment scores with your personal bests
+* Configuration-based score reading - program should be future-proof to work with all future Touhou games (or any x86 PC shmup for that matter)
+
+## Supported Games ##
+
+* Touhou 6: the Embodiment of Scarlet Devil
+* Touhou 7: Perfect Cherry Blossom
+* Touhou 8: Imperishable Night
+
+## How to Use ##
