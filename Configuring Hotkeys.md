@@ -4,7 +4,10 @@ The first time you run TouhouSplits.exe, it will create a **TouhouSplits\Hotkeys
 
 Each *Hotkey* node represents one available hotkey. Each node must have a corresponding *method* and *keys* attribute. Except for the ToggleHotkeys method, each method can have any number of hotkeys associated with it (including 0).
 
+To include key modifiers in your hotkeys (ie. Shift, Ctrl, ect.), separate the keys using the + symbol. For example, Ctrl+Alt+F1.
+
 A listing of all of the available keys values can be found here: [link](https://msdn.microsoft.com/en-us/library/system.windows.forms.keys(v=vs.110).aspx) 
+
 
 ## Methods ##
 
