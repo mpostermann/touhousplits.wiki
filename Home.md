@@ -6,15 +6,6 @@ Touhou Splits is a score-tracking program for Touhou and other PC shmups! Touhou
 
 ![Sample2.png](https://bitbucket.org/repo/BgbqjRL/images/540314884-Sample2.png)
 
-## Requirements ##
-
-* .NET Framework 4.0: Download from [here](https://www.microsoft.com/en-us/download/details.aspx?id=17851)
-
-## Download ##
-
-* [Latest Version](https://bitbucket.org/MPOstermann/touhousplits/downloads/TouhouSplits_v1.0.0.0.zip)
-* [All Downloads](https://bitbucket.org/MPOstermann/touhousplits/downloads/)
-
 ## Features ##
 
 * Reads your score while you are running a game
@@ -26,6 +17,15 @@ Touhou Splits is a score-tracking program for Touhou and other PC shmups! Touhou
 * Touhou 6: the Embodiment of Scarlet Devil
 * Touhou 7: Perfect Cherry Blossom
 * Touhou 8: Imperishable Night
+
+## Requirements ##
+
+* .NET Framework 4.0: Download from [here](https://www.microsoft.com/en-us/download/details.aspx?id=17851)
+
+## Download ##
+
+* [Latest Version](https://bitbucket.org/MPOstermann/touhousplits/downloads/TouhouSplits_v1.0.0.0.zip)
+* [All Downloads](https://bitbucket.org/MPOstermann/touhousplits/downloads/)
 
 ## How to Use ##
 
