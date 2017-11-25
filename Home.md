@@ -14,9 +14,22 @@ Touhou Splits is a score-tracking program for Touhou and other PC shmups! Touhou
 
 ## Current Supported Games ##
 
+### Touhou Series ###
 * Touhou 6: the Embodiment of Scarlet Devil
 * Touhou 7: Perfect Cherry Blossom
 * Touhou 8: Imperishable Night
+* Touhou 10: Mountain of Faith
+* Touhou 11: Subterranean Animism
+* Touhou 12: Undefined Fantastic Object
+* Touhou 12.8: Yousei Daisensou (Great Fairy Wars)
+* Touhou 13: Ten Desires
+* Touhou 14: Double Dealing Character
+* Touhou 15: Legacy of Lunatic Kingdom
+* Touhou 16: Hidden Star in Four Seasons
+
+### Other Games ###
+* Eden's Edge
+* Eden's Aegis
 
 ## Requirements ##
 
