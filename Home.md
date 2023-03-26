@@ -4,7 +4,7 @@
 
 Touhou Splits is a score-tracking program for Touhou and other PC shmups! Touhou Splits makes it easy to track your scores for individual stages or segments while playing a run.
 
-![Sample2.png](https://bitbucket.org/repo/BgbqjRL/images/540314884-Sample2.png)
+![540314884-Sample2](https://user-images.githubusercontent.com/82477657/227805830-6077cf58-d614-4fca-a99e-68df1575604d.png)
 
 ## Features ##
 
@@ -37,11 +37,10 @@ Touhou Splits is a score-tracking program for Touhou and other PC shmups! Touhou
 
 ## Download ##
 
-* [Latest Version](https://bitbucket.org/MPOstermann/touhousplits/downloads/TouhouSplits_v1.0.0.2.zip)
-* [All Downloads](https://bitbucket.org/MPOstermann/touhousplits/downloads/)
+* [All Releases](https://github.com/mpostermann/touhousplits/releases)
 
 ## How to Use ##
 
-* [Quick Start Guide](https://bitbucket.org/MPOstermann/touhousplits/wiki/Quick%20Start%20Guide)
-* [Configuring Hotkeys](https://bitbucket.org/MPOstermann/touhousplits/wiki/Configuring%20Hotkeys)
-* [Frequently Asked Questions](https://bitbucket.org/MPOstermann/touhousplits/wiki/Frequently%20Asked%20Questions)
+* [Quick Start Guide](https://github.com/mpostermann/touhousplits/wiki/Quick-Start-Guide)
+* [Configuring Hotkeys](https://github.com/mpostermann/touhousplits/wiki/Configuring-Hotkeys)
+* [Frequently Asked Questions](https://github.com/mpostermann/touhousplits/wiki/Frequently-Asked-Questions)
