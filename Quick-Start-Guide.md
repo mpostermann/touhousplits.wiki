@@ -6,7 +6,8 @@ Before recording your scores, the first thing you will need to do is create your
 
 In the window that pops up, you can create your splits file you will use to while playing your game. This should be scores for your personal best run, which you will compare your future runs against.
 
-![EditSplits.png](https://bitbucket.org/repo/BgbqjRL/images/2909140335-EditSplits.png)
+![2909140335-EditSplits](https://user-images.githubusercontent.com/82477657/227805947-cb3c2ed3-3b7b-4416-9140-3cfc48d94253.png)
+
 
 **Fields**
 
@@ -20,23 +21,19 @@ In the window that pops up, you can create your splits file you will use to whil
 
 When finished, click the Save button and choose a location to save your splits file. You will then be returned to the main window with your new splits file loaded.
 
-![MainWindow.png](https://bitbucket.org/repo/BgbqjRL/images/2443902750-MainWindow.png)
+![2443902750-MainWindow](https://user-images.githubusercontent.com/82477657/227805956-1c93d52d-a71b-411c-b485-5d288558bf02.png)
 
 Now that your splits are save to file, you can load these splits in the future by selecting *File > Open Splits*.
-
-
-
-
 
 ## Record New Splits ##
 
 After loading a splits file, you can start the associated Touhou game and start recording your scores! Open your Touhou game, and then press the *Start Recording Splits* hotkey (NumPad7 by default). You'll notice that your current score appears at the bottom as well as next to the first segment.
 
-![MainWindow-Recording0.png](https://bitbucket.org/repo/BgbqjRL/images/3509807699-MainWindow-Recording0.png)
+![3509807699-MainWindow-Recording0](https://user-images.githubusercontent.com/82477657/227805965-d10a47fc-a8d6-4cb1-8a3e-f6b4717d9eec.png)
 
 Now play the game like normal! Once you reach the end of the segment, press the *Split Segment* hotkey (NumPad0 by default). You'll notice that the segment for the first segment stops increasing, and now your score appears next to the second segment. Continue playing the game, pressing NumPad0 at the end of each segment until you have finished the run (or you can stop recording early by pressing NumPad7 again).
 
-![MainWindow-Recording1.png](https://bitbucket.org/repo/BgbqjRL/images/1344536243-MainWindow-Recording1.png)
+![1344536243-MainWindow-Recording1](https://user-images.githubusercontent.com/82477657/227805972-d1c8e44b-10fe-40e7-91ca-449079a21330.png)
 
 If your final score was less than your personal best, then your score will appear in red. If you did beat your personal best, then your score will appear in green, and your splits file will automatically be updated with your new scores!
 
