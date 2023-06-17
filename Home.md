@@ -26,10 +26,14 @@ Touhou Splits is a score-tracking program for Touhou and other PC shmups! Touhou
 * Touhou 14: Double Dealing Character
 * Touhou 15: Legacy of Lunatic Kingdom
 * Touhou 16: Hidden Star in Four Seasons
+* Touhou Makukasai ~ Fantastic Danmaku Festival Part II
 
 ### Other Games ###
 * Eden's Edge
 * Eden's Aegis
+* Mushihimesama
+* Sispri Gauntlet
+* Rolling Gunner
 
 ## Requirements ##
 
